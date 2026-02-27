@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Register</title>
+</head>
+
+<body>
+
+<h1>Create Account</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+Full Name:
+<br>
+<input type="text" name="name" required>
+
+<br><br>
+
+Username:
+<br>
+<input type="text" name="username" required>
+
+<br><br>
+
+Email:
+<br>
+<input type="email" name="email" required>
+
+<br><br>
+
+Phone:
+<br>
+<input type="text" name="phone" required>
+
+<br><br>
+
+Date of Birth:
+<br>
+<input type="date" name="dob" required>
+
+<br><br>
+
+Profile Picture (Optional):
+<br>
+<input type="file" name="profile_pic" accept="image/*">
+
+<br><br>
+
+About Me:
+<br>
+<textarea name="about" rows="4" cols="30"></textarea>
+
+<br><br>
+
+Password:
+<br>
+<input type="password" name="password" required>
+
+<br><br>
+
+Confirm Password:
+<br>
+<input type="password" name="confirm_password" required>
+
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+<br>
+
+<a href="/login">Already have account? Login</a>
+
+</body>
+
+</html>

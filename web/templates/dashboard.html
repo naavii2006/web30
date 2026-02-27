@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>My Profile</title>
+
+</head>
+
+<body>
+
+<h1>My Profile</h1>
+
+<center>
+
+<img src="{{ url_for('static', filename='uploads/' + user['profile_pic']) }}" 
+width="150"
+style="border-radius:50%;">
+
+</center>
+
+<hr>
+
+<b>Full Name:</b>
+{{user["name"]}}
+
+<br><br>
+
+<b>Username:</b>
+{{user["username"]}}
+
+<br><br>
+
+<b>Email:</b>
+{{user["email"]}}
+
+<br><br>
+
+<b>Phone:</b>
+{{user["phone"]}}
+
+<br><br>
+
+<b>Date of Birth:</b>
+{{user["dob"]}}
+
+<br><br>
+
+<b>About Me:</b>
+
+<br>
+
+{{user["about"]}}
+
+<hr>
+
+<b>Member Since:</b>
+
+{{user["created_at"]}}
+
+<br><br>
+
+<a href="/edit_profile">Edit Profile</a>
+
+<br><br>
+
+<a href="/login">Logout</a>
+
+</body>
+
+</html>

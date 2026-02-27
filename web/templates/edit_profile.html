@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title>Edit Profile</title>
+</head>
+
+<body>
+
+<h1>Edit Profile</h1>
+
+<center>
+
+<img src="{{ url_for('static', filename='uploads/' + user['profile_pic']) }}" 
+width="150">
+
+<br><br>
+
+Change Profile Picture:
+
+<br><br>
+
+<input type="file" name="profile_pic" form="editForm" accept="image/*">
+
+<br><br>
+
+Remove Profile Picture:
+
+<input type="checkbox" name="remove_pic" form="editForm">
+
+</center>
+
+<hr>
+
+<form method="POST" enctype="multipart/form-data" id="editForm">
+
+Full Name:
+<br>
+<input type="text" name="name" value="{{user['name']}}">
+
+<br><br>
+
+Username:
+<br>
+<input type="text" name="username" value="{{user['username']}}">
+
+<br><br>
+
+Date of Birth:
+<br>
+<input type="date" name="dob" value="{{user['dob']}}">
+
+<br><br>
+
+About Me:
+<br>
+
+<textarea name="about">{{user['about']}}</textarea>
+
+<br><br>
+
+<input type="submit" value="Update Profile">
+
+</form>
+
+<br>
+
+<a href="/dashboard">Back to Dashboard</a>
+
+</body>
+
+</html>
